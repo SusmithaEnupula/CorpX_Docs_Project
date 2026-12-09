@@ -62,6 +62,9 @@ jobs:
         run: node script/url-checker.js -t "$URL_CHECKER_TIMEOUT"
 
   build:
+    permissions:
+      contents: read
+      pages: read
     needs: test
     runs-on: ubuntu-latest
     steps:
